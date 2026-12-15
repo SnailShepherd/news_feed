@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T19:39:31.952324+00:00",
+  "generated_at": "2026-12-15T03:59:26.768930+00:00",
   "sources": [
     {
       "source": "НОТИМ",
-      "index_fetch_status": "fetched",
+      "index_fetch_status": "unchanged",
       "failure_class": null,
       "consecutive_failures": 0,
       "consecutive_fetch_failures": 0,
@@ -20,8 +20,8 @@
         }
       ],
       "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 2,
-      "accepted_articles": 2,
+      "attempted_articles": 0,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -57,9 +57,9 @@
           "accepted_links": 15
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 1,
-      "accepted_articles": 1,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 0,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -117,19 +117,25 @@
     },
     {
       "source": "ФАУ ФЦС",
-      "index_fetch_status": "fetched",
+      "index_fetch_status": "unchanged",
       "failure_class": null,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
-      "consecutive_article_failures": 0,
+      "consecutive_article_failures": 1,
       "raw_link_candidates": 50,
       "accepted_links": 50,
-      "index_attempts": [],
+      "index_attempts": [
+        {
+          "url": "https://faufcc.ru/press-tsentr/novosti",
+          "raw_link_candidates": 0,
+          "accepted_links": 0
+        }
+      ],
       "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 13,
-      "accepted_articles": 1,
+      "attempted_articles": 12,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 12,
@@ -151,8 +157,8 @@
       "source": "Главгосэкспертиза России",
       "index_fetch_status": "failed",
       "failure_class": "source_fetch_failure",
-      "consecutive_failures": 243,
-      "consecutive_fetch_failures": 207,
+      "consecutive_failures": 244,
+      "consecutive_fetch_failures": 208,
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 32,
       "consecutive_article_failures": 0,
@@ -196,7 +202,7 @@
     },
     {
       "source": "АНЦБ",
-      "index_fetch_status": "fetched",
+      "index_fetch_status": "unchanged",
       "failure_class": null,
       "consecutive_failures": 0,
       "consecutive_fetch_failures": 0,
@@ -213,8 +219,8 @@
         }
       ],
       "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 5,
-      "accepted_articles": 5,
+      "attempted_articles": 0,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -250,9 +256,9 @@
           "accepted_links": 12
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 2,
-      "accepted_articles": 2,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 0,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -288,9 +294,9 @@
           "accepted_links": 18
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 3,
-      "accepted_articles": 3,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 0,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -312,9 +318,9 @@
       "source": "Интерфакс-Недвижимость",
       "index_fetch_status": "parser_error",
       "failure_class": "crawler_parser_error",
-      "consecutive_failures": 243,
+      "consecutive_failures": 244,
       "consecutive_fetch_failures": 0,
-      "consecutive_parser_failures": 236,
+      "consecutive_parser_failures": 237,
       "consecutive_discovery_failures": 2,
       "consecutive_article_failures": 0,
       "raw_link_candidates": 0,
@@ -359,10 +365,10 @@
       "source": "Металлоснабжение и сбыт",
       "index_fetch_status": "fetched",
       "failure_class": "discovery_filter_failure",
-      "consecutive_failures": 243,
+      "consecutive_failures": 244,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
-      "consecutive_discovery_failures": 238,
+      "consecutive_discovery_failures": 239,
       "consecutive_article_failures": 0,
       "raw_link_candidates": 7,
       "accepted_links": 0,
@@ -409,18 +415,18 @@
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
       "consecutive_article_failures": 0,
-      "raw_link_candidates": 179,
-      "accepted_links": 38,
+      "raw_link_candidates": 180,
+      "accepted_links": 43,
       "index_attempts": [
         {
           "url": "https://www.pnp.ru/economics/",
-          "raw_link_candidates": 179,
-          "accepted_links": 38
+          "raw_link_candidates": 180,
+          "accepted_links": 43
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 8,
-      "accepted_articles": 8,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 6,
+      "accepted_articles": 6,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -442,11 +448,11 @@
       "source": "ЕРЗ.РФ",
       "index_fetch_status": "fetched",
       "failure_class": "discovery_filter_failure",
-      "consecutive_failures": 61,
+      "consecutive_failures": 62,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
-      "consecutive_discovery_failures": 61,
-      "consecutive_article_failures": 61,
+      "consecutive_discovery_failures": 62,
+      "consecutive_article_failures": 62,
       "raw_link_candidates": 225,
       "accepted_links": 0,
       "index_attempts": [
@@ -499,9 +505,9 @@
           "accepted_links": 60
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 9,
-      "accepted_articles": 9,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 13,
+      "accepted_articles": 13,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -537,9 +543,9 @@
           "accepted_links": 20
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 11,
-      "accepted_articles": 11,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 0,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -604,18 +610,18 @@
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
       "consecutive_article_failures": 0,
-      "raw_link_candidates": 2359,
+      "raw_link_candidates": 2356,
       "accepted_links": 20,
       "index_attempts": [
         {
           "url": "https://realty.ria.ru/lenta/",
-          "raw_link_candidates": 2359,
+          "raw_link_candidates": 2356,
           "accepted_links": 20
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 15,
-      "accepted_articles": 15,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 3,
+      "accepted_articles": 3,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -637,26 +643,26 @@
       "source": "Российская газета: Экономика",
       "index_fetch_status": "fetched",
       "failure_class": "article_fetch_degradation",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
-      "consecutive_article_failures": 1,
-      "raw_link_candidates": 2409,
-      "accepted_links": 708,
+      "consecutive_article_failures": 2,
+      "raw_link_candidates": 2364,
+      "accepted_links": 735,
       "index_attempts": [
         {
           "url": "https://rg.ru/rubric/tema/ekonomika",
-          "raw_link_candidates": 2409,
-          "accepted_links": 708
+          "raw_link_candidates": 2364,
+          "accepted_links": 735
         }
       ],
-      "last_successful_discovery_at": "2026-12-14T19:39:31.952324+00:00",
-      "attempted_articles": 73,
-      "accepted_articles": 25,
-      "article_fetch_degradations": 1,
+      "last_successful_discovery_at": "2026-12-15T03:59:26.768930+00:00",
+      "attempted_articles": 50,
+      "accepted_articles": 2,
+      "article_fetch_degradations": 2,
       "feed_content_fallbacks": 0,
-      "empty_rejections": 40,
+      "empty_rejections": 39,
       "short_rejections": 7,
       "future_date_rejections": 0,
       "publication_rejections_by_signal": {},
@@ -669,7 +675,7 @@
       "structured_zero_records": 0,
       "structured_article_extraction_failures": 0,
       "cached_fallback_used": false,
-      "last_error": "article fetch unavailable: rg.ru: 404 Client Error: Not Found for url: https://rg.ru/rg/2026/12/15.html, 404 Client Error: Not Found for url: https://rg.ru/rg/2026/12/15.html, 404 Client Error: Not Found for url: https://rg.ru/rg/2026/12/15.html, 404 Client Error: Not Found for url: https://rg.ru/rg/2026/12/15.html"
+      "last_error": "article fetch unavailable: rg.ru: 404 Client Error: Not Found for url: https://rg.ru/rg-centr/2026/12/15.html, 404 Client Error: Not Found for url: https://rg.ru/rg-centr/2026/12/15.html, 404 Client Error: Not Found for url: https://rg.ru/rg-centr/2026/12/15.html, 404 Client Error: Not Found for url: https://rg.ru/rg-centr/2026/12/15.html"
     }
   ]
 }
