@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:58:59.610012+00:00",
+  "generated_at": "2027-01-02T14:44:44.166879+00:00",
   "sources": [
     {
       "source": "НОТИМ",
@@ -57,7 +57,7 @@
           "accepted_links": 15
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
       "attempted_articles": 0,
       "accepted_articles": 0,
       "article_fetch_degradations": 0,
@@ -79,7 +79,7 @@
     },
     {
       "source": "Гостинформ",
-      "index_fetch_status": "unchanged",
+      "index_fetch_status": "fetched",
       "failure_class": null,
       "consecutive_failures": 0,
       "consecutive_fetch_failures": 0,
@@ -95,7 +95,7 @@
           "accepted_links": 10
         }
       ],
-      "last_successful_discovery_at": "2026-12-30T23:03:37.622574+00:00",
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
       "attempted_articles": 0,
       "accepted_articles": 0,
       "article_fetch_degradations": 0,
@@ -119,11 +119,11 @@
       "source": "ФАУ ФЦС",
       "index_fetch_status": "unchanged",
       "failure_class": null,
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
-      "consecutive_article_failures": 5,
+      "consecutive_article_failures": 6,
       "raw_link_candidates": 50,
       "accepted_links": 50,
       "index_attempts": [
@@ -157,8 +157,8 @@
       "source": "Главгосэкспертиза России",
       "index_fetch_status": "failed",
       "failure_class": "source_fetch_failure",
-      "consecutive_failures": 278,
-      "consecutive_fetch_failures": 242,
+      "consecutive_failures": 279,
+      "consecutive_fetch_failures": 243,
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 32,
       "consecutive_article_failures": 0,
@@ -256,7 +256,7 @@
           "accepted_links": 12
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
       "attempted_articles": 0,
       "accepted_articles": 0,
       "article_fetch_degradations": 0,
@@ -291,10 +291,11 @@
         {
           "url": "https://minfin.gov.ru/ru/press-center/",
           "raw_link_candidates": 118,
-          "accepted_links": 18
+          "accepted_links": 18,
+          "cached": true
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
       "attempted_articles": 0,
       "accepted_articles": 0,
       "article_fetch_degradations": 0,
@@ -311,16 +312,16 @@
       "structured_schema_mismatches": 0,
       "structured_zero_records": 0,
       "structured_article_extraction_failures": 0,
-      "cached_fallback_used": false,
+      "cached_fallback_used": true,
       "last_error": null
     },
     {
       "source": "Интерфакс-Недвижимость",
       "index_fetch_status": "parser_error",
       "failure_class": "crawler_parser_error",
-      "consecutive_failures": 278,
+      "consecutive_failures": 279,
       "consecutive_fetch_failures": 0,
-      "consecutive_parser_failures": 271,
+      "consecutive_parser_failures": 272,
       "consecutive_discovery_failures": 2,
       "consecutive_article_failures": 0,
       "raw_link_candidates": 0,
@@ -365,10 +366,10 @@
       "source": "Металлоснабжение и сбыт",
       "index_fetch_status": "fetched",
       "failure_class": "discovery_filter_failure",
-      "consecutive_failures": 278,
+      "consecutive_failures": 279,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
-      "consecutive_discovery_failures": 273,
+      "consecutive_discovery_failures": 274,
       "consecutive_article_failures": 0,
       "raw_link_candidates": 7,
       "accepted_links": 0,
@@ -416,17 +417,17 @@
       "consecutive_discovery_failures": 0,
       "consecutive_article_failures": 0,
       "raw_link_candidates": 168,
-      "accepted_links": 39,
+      "accepted_links": 38,
       "index_attempts": [
         {
           "url": "https://www.pnp.ru/economics/",
           "raw_link_candidates": 168,
-          "accepted_links": 39
+          "accepted_links": 38
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
-      "attempted_articles": 1,
-      "accepted_articles": 1,
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
+      "attempted_articles": 0,
+      "accepted_articles": 0,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -448,11 +449,11 @@
       "source": "ЕРЗ.РФ",
       "index_fetch_status": "fetched",
       "failure_class": "discovery_filter_failure",
-      "consecutive_failures": 96,
+      "consecutive_failures": 97,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
-      "consecutive_discovery_failures": 96,
-      "consecutive_article_failures": 96,
+      "consecutive_discovery_failures": 97,
+      "consecutive_article_failures": 97,
       "raw_link_candidates": 225,
       "accepted_links": 0,
       "index_attempts": [
@@ -483,13 +484,13 @@
           "signal": "api:date",
           "raw_value": "2027-10-24T17:30:00+03:00",
           "url": "https://erzrf.ru/news/s-prikhodom-oseni-spros-na-novostroyki-nachal-ostyvat",
-          "future_offset_seconds": 25544480,
+          "future_offset_seconds": 25487696,
           "classification": "clearly_invalid_future_date"
         }
       ],
       "canonical_rejections_by_reason": {},
       "canonical_rejection_samples": [],
-      "maximum_future_offset_seconds": 25544480,
+      "maximum_future_offset_seconds": 25487696,
       "structured_endpoint_fetch_failures": 0,
       "structured_schema_mismatches": 1,
       "structured_zero_records": 0,
@@ -515,7 +516,7 @@
           "accepted_links": 60
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
       "attempted_articles": 0,
       "accepted_articles": 0,
       "article_fetch_degradations": 0,
@@ -539,11 +540,11 @@
       "source": "Правительство РФ",
       "index_fetch_status": "fetched",
       "failure_class": null,
-      "consecutive_failures": 3,
+      "consecutive_failures": 0,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
-      "consecutive_article_failures": 3,
+      "consecutive_article_failures": 0,
       "raw_link_candidates": 122,
       "accepted_links": 20,
       "index_attempts": [
@@ -553,12 +554,12 @@
           "accepted_links": 20
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
-      "attempted_articles": 1,
-      "accepted_articles": 0,
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
+      "attempted_articles": 2,
+      "accepted_articles": 2,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
-      "empty_rejections": 1,
+      "empty_rejections": 0,
       "short_rejections": 0,
       "future_date_rejections": 0,
       "publication_rejections_by_signal": {},
@@ -591,7 +592,7 @@
           "accepted_links": 36
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
       "attempted_articles": 0,
       "accepted_articles": 0,
       "article_fetch_degradations": 0,
@@ -620,18 +621,18 @@
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
       "consecutive_article_failures": 0,
-      "raw_link_candidates": 2377,
+      "raw_link_candidates": 2384,
       "accepted_links": 20,
       "index_attempts": [
         {
           "url": "https://realty.ria.ru/lenta/",
-          "raw_link_candidates": 2377,
+          "raw_link_candidates": 2384,
           "accepted_links": 20
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
-      "attempted_articles": 0,
-      "accepted_articles": 0,
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
+      "attempted_articles": 3,
+      "accepted_articles": 3,
       "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
       "empty_rejections": 0,
@@ -652,28 +653,28 @@
     {
       "source": "Российская газета: Экономика",
       "index_fetch_status": "fetched",
-      "failure_class": "article_fetch_degradation",
-      "consecutive_failures": 3,
+      "failure_class": null,
+      "consecutive_failures": 0,
       "consecutive_fetch_failures": 0,
       "consecutive_parser_failures": 0,
       "consecutive_discovery_failures": 0,
-      "consecutive_article_failures": 3,
-      "raw_link_candidates": 2190,
-      "accepted_links": 660,
+      "consecutive_article_failures": 0,
+      "raw_link_candidates": 2003,
+      "accepted_links": 652,
       "index_attempts": [
         {
           "url": "https://rg.ru/rubric/tema/ekonomika",
-          "raw_link_candidates": 2190,
-          "accepted_links": 660
+          "raw_link_candidates": 2003,
+          "accepted_links": 652
         }
       ],
-      "last_successful_discovery_at": "2027-01-01T22:58:59.610012+00:00",
-      "attempted_articles": 43,
-      "accepted_articles": 3,
-      "article_fetch_degradations": 1,
+      "last_successful_discovery_at": "2027-01-02T14:44:44.166879+00:00",
+      "attempted_articles": 61,
+      "accepted_articles": 22,
+      "article_fetch_degradations": 0,
       "feed_content_fallbacks": 0,
-      "empty_rejections": 31,
-      "short_rejections": 8,
+      "empty_rejections": 30,
+      "short_rejections": 9,
       "future_date_rejections": 0,
       "publication_rejections_by_signal": {},
       "publication_rejection_samples": [],
@@ -685,7 +686,7 @@
       "structured_zero_records": 0,
       "structured_article_extraction_failures": 0,
       "cached_fallback_used": false,
-      "last_error": "article fetch unavailable: rg.ru: 404 Client Error: Not Found for url: https://rg.ru/subbota/2026/12/30.html, 404 Client Error: Not Found for url: https://rg.ru/subbota/2026/12/30.html, 404 Client Error: Not Found for url: https://rg.ru/subbota/2026/12/30.html, 404 Client Error: Not Found for url: https://rg.ru/subbota/2026/12/30.html"
+      "last_error": null
     }
   ]
 }
